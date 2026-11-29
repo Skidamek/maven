@@ -1,0 +1,100 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "pl.skidam",
+    "module": "toml-edit",
+    "version": "0.4.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "toml-edit-0.4.1.jar",
+          "url": "toml-edit-0.4.1.jar",
+          "size": 143443,
+          "sha512": "1e43bd8c6e11cab7267430568b6bde236443dafbcb397b380fa0b48c6bdfe3dba126c89536f95bc978b40a37566ec63ea0aba398acd242c2099ad781f3143219",
+          "sha256": "31d7950651a511677e5d33349096801ff3ae0f546a726a111465e0c4ae3dc8ca",
+          "sha1": "1ad77e159b819754afbad17a665ac7ddc2d14ba6",
+          "md5": "d02100e600c1ac3fab5aaf842c413121"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "toml-edit-0.4.1.jar",
+          "url": "toml-edit-0.4.1.jar",
+          "size": 143443,
+          "sha512": "1e43bd8c6e11cab7267430568b6bde236443dafbcb397b380fa0b48c6bdfe3dba126c89536f95bc978b40a37566ec63ea0aba398acd242c2099ad781f3143219",
+          "sha256": "31d7950651a511677e5d33349096801ff3ae0f546a726a111465e0c4ae3dc8ca",
+          "sha1": "1ad77e159b819754afbad17a665ac7ddc2d14ba6",
+          "md5": "d02100e600c1ac3fab5aaf842c413121"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "toml-edit-0.4.1-sources.jar",
+          "url": "toml-edit-0.4.1-sources.jar",
+          "size": 72189,
+          "sha512": "5da632bd3494f9948160dc35c60b159e4e4a5bcb893774d5a96d9217b625a6e4b1c3f7c0f0f662028a347203a37505405cc542c13d89501dd0d6f5ddc899bc90",
+          "sha256": "bf169c6f123ba67f1e3291850e8d06ad8d0355178011701b49b3d9220ee48ebc",
+          "sha1": "6f9d73a9ca55489ad29027fc86eca0acd0bdc486",
+          "md5": "970afb41ad54872b910cb70fecd5e594"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "toml-edit-0.4.1-javadoc.jar",
+          "url": "toml-edit-0.4.1-javadoc.jar",
+          "size": 202572,
+          "sha512": "47e62fee5c3445df75f7bac2e5fc17a6dae54ecbb863361f1aa0d7eea9e443b633a1c41de9a76400b0e2828b923392a171987241799cec470601eb47729f583f",
+          "sha256": "3aa45f16aee9a61852f7cc263fab2f9bf683b4c086b9d9b01506beda6b7bc8da",
+          "sha1": "412398190e7bfb0ef09d7fa0fdcaf6ed4199b441",
+          "md5": "d9895fd4e03840043ea4e53962391a1b"
+        }
+      ]
+    }
+  ]
+}
