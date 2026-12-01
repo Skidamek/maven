@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "pl.skidam",
+    "module": "aircompressor",
+    "version": "2.0.3-2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "aircompressor-2.0.3-2.jar",
+          "url": "aircompressor-2.0.3-2.jar",
+          "size": 112258,
+          "sha512": "7a9475649350bac5344c23d377a6269a0f8725309b33f30538ccba3dc7f4c013ee4ae04144876d3474f0dfebbb5d7afe202233087633985a662ae48bd5a1b2b0",
+          "sha256": "fcf563d3ec595bbc6f40c4481073bda3ab23380fd40f30ce4566249e7a09edd2",
+          "sha1": "190cc118f14d3d2269e51198a1906603b765ff35",
+          "md5": "de4880a2831ea4efc70d9c12db5929ec"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "aircompressor-2.0.3-2.jar",
+          "url": "aircompressor-2.0.3-2.jar",
+          "size": 112258,
+          "sha512": "7a9475649350bac5344c23d377a6269a0f8725309b33f30538ccba3dc7f4c013ee4ae04144876d3474f0dfebbb5d7afe202233087633985a662ae48bd5a1b2b0",
+          "sha256": "fcf563d3ec595bbc6f40c4481073bda3ab23380fd40f30ce4566249e7a09edd2",
+          "sha1": "190cc118f14d3d2269e51198a1906603b765ff35",
+          "md5": "de4880a2831ea4efc70d9c12db5929ec"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "aircompressor-2.0.3-2-sources.jar",
+          "url": "aircompressor-2.0.3-2-sources.jar",
+          "size": 87175,
+          "sha512": "968b4dea8206e827280c451e9668a8506a6b2870dbf82f76057e00c67133f722d1ca8e86b7bdacab26a248cfe49f2e7d831083639b87ca749f623f086e84383c",
+          "sha256": "8730f96170c69dc4297ec76d57159a3e98184364c43b74c5a068830baeca1849",
+          "sha1": "20a04a0bb965f014b400c5a6d05713dd23027cc4",
+          "md5": "7cd819df3fa5041e0fb6e2fc339ab5a3"
+        }
+      ]
+    }
+  ]
+}
