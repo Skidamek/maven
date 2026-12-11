@@ -1,0 +1,140 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "pl.skidam",
+    "module": "mcholepunch-server-netty",
+    "version": "0.2.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "pl.skidam",
+          "module": "mcholepunch-core",
+          "version": {
+            "requires": "0.2.0"
+          }
+        },
+        {
+          "group": "io.netty",
+          "module": "netty-transport",
+          "version": {
+            "requires": "4.1.68.Final"
+          }
+        },
+        {
+          "group": "io.netty",
+          "module": "netty-buffer",
+          "version": {
+            "requires": "4.1.68.Final"
+          }
+        },
+        {
+          "group": "io.netty",
+          "module": "netty-codec",
+          "version": {
+            "requires": "4.1.68.Final"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mcholepunch-server-netty-0.2.0.jar",
+          "url": "mcholepunch-server-netty-0.2.0.jar",
+          "size": 44619,
+          "sha512": "7695b2273f1e2d5911ac66d674dac7f17744755e1f1a76cb87c83b45bc58ab047472c3c9faa3df7d918f17a8b340d00f145529c4430a0c668a3e09e164d21ded",
+          "sha256": "8a872dea7d19846cf9c3550f6cc2e56deca567a352ac1f0f0aa07b7324480e6e",
+          "sha1": "09072aa4053e9f86558c112ab5f042f5df7dfbe9",
+          "md5": "02ab301e765f701dcd25384db37a5ebb"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "pl.skidam",
+          "module": "mcholepunch-core",
+          "version": {
+            "requires": "0.2.0"
+          }
+        },
+        {
+          "group": "io.netty",
+          "module": "netty-transport",
+          "version": {
+            "requires": "4.1.68.Final"
+          }
+        },
+        {
+          "group": "io.netty",
+          "module": "netty-buffer",
+          "version": {
+            "requires": "4.1.68.Final"
+          }
+        },
+        {
+          "group": "io.netty",
+          "module": "netty-codec",
+          "version": {
+            "requires": "4.1.68.Final"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mcholepunch-server-netty-0.2.0.jar",
+          "url": "mcholepunch-server-netty-0.2.0.jar",
+          "size": 44619,
+          "sha512": "7695b2273f1e2d5911ac66d674dac7f17744755e1f1a76cb87c83b45bc58ab047472c3c9faa3df7d918f17a8b340d00f145529c4430a0c668a3e09e164d21ded",
+          "sha256": "8a872dea7d19846cf9c3550f6cc2e56deca567a352ac1f0f0aa07b7324480e6e",
+          "sha1": "09072aa4053e9f86558c112ab5f042f5df7dfbe9",
+          "md5": "02ab301e765f701dcd25384db37a5ebb"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "mcholepunch-server-netty-0.2.0-sources.jar",
+          "url": "mcholepunch-server-netty-0.2.0-sources.jar",
+          "size": 20678,
+          "sha512": "91db6f75f1b90db916d48ef0c630edb17c896153973651cb351489b22805d04d7997606429cda928439c8ec7c8ef07e89f9562334506b2e3e5a5563965d7c8ca",
+          "sha256": "0dfeafbb24b0f5a2c0df9d4dbb83a911c8c80e7d5b48ae9daef55124b5c91ed5",
+          "sha1": "0a82d947acef2d0d9b5b9aae5a6698c90123029d",
+          "md5": "9399d1535af7f25337080ef4ef564742"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "pl.skidam",
+    "module": "mcholepunch-core",
+    "version": "0.2.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "mcholepunch-core-0.2.0.jar",
+          "url": "mcholepunch-core-0.2.0.jar",
+          "size": 82475,
+          "sha512": "4c7f32cdc0caa165795f2c4edc3a8c8300958a7334340ed30f53670d8d0d656de40f425a526671c929a9936537aafe4a3c30976d0c298a9c4c5c1601c0cc5012",
+          "sha256": "87677aea53e033ac3ebdb3347cdccc81c80478a7240515b5d71dbae970c9f9b2",
+          "sha1": "3bde8e37c96d6570fd0ef3d5f03811b30ba00f7c",
+          "md5": "1712e0df479d3859d0f330e6c03b80f3"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.apache.logging.log4j",
+          "module": "log4j-api",
+          "version": {
+            "requires": "2.26.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mcholepunch-core-0.2.0.jar",
+          "url": "mcholepunch-core-0.2.0.jar",
+          "size": 82475,
+          "sha512": "4c7f32cdc0caa165795f2c4edc3a8c8300958a7334340ed30f53670d8d0d656de40f425a526671c929a9936537aafe4a3c30976d0c298a9c4c5c1601c0cc5012",
+          "sha256": "87677aea53e033ac3ebdb3347cdccc81c80478a7240515b5d71dbae970c9f9b2",
+          "sha1": "3bde8e37c96d6570fd0ef3d5f03811b30ba00f7c",
+          "md5": "1712e0df479d3859d0f330e6c03b80f3"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "mcholepunch-core-0.2.0-sources.jar",
+          "url": "mcholepunch-core-0.2.0-sources.jar",
+          "size": 40661,
+          "sha512": "edf84d24d814d35058745d4e545f5a2fd4f9ac8eb818e8870ae191142761f75cf8df149795330fd2269c50ec0561210004c310ce6c95bb7972bd9481c7e7639c",
+          "sha256": "fd88820c51729eb41fca6a0daa09191e70a9e73c56e90c0a812f988fa0d2df36",
+          "sha1": "edff04f74c65363e490124bb243b562d2b3eaab7",
+          "md5": "7c0ee855713ee45ba9210713f3e42e5e"
+        }
+      ]
+    }
+  ]
+}
